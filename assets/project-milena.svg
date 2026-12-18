@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="588" height="308" viewBox="0 0 588 308" role="img" aria-label="Dra. Milena Takenaka — Site institucional para consultório odontológico. Interface rápida, totalmente responsiva e com foco direto no agendamento de consultas.">
+<title>Dra. Milena Takenaka (dramilenatakenaka.com)</title>
+<desc>Site institucional para consultório odontológico. Interface rápida, totalmente responsiva e com foco direto no agendamento de consultas.</desc>
+<defs>
+  <linearGradient id="silver-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#FFFFFF"/>
+    <stop offset="28%" stop-color="#DCE3EC"/>
+    <stop offset="56%" stop-color="#8F99A8"/>
+    <stop offset="82%" stop-color="#F3F6FA"/>
+    <stop offset="100%" stop-color="#A6B0BF"/>
+  </linearGradient>
+  
+  <linearGradient id="glass-bg" x1="0%" y1="0%" x2="88%" y2="100%">
+    <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.095"/>
+    <stop offset="48%" stop-color="#FFFFFF" stop-opacity="0.022"/>
+    <stop offset="100%" stop-color="#D2DAE4" stop-opacity="0.075"/>
+  </linearGradient>
+  <linearGradient id="glass-pill" x1="0%" y1="0%" x2="0%" y2="100%">
+    <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.12"/>
+    <stop offset="100%" stop-color="#D2DAE4" stop-opacity="0.035"/>
+  </linearGradient>
+  <linearGradient id="glass-cta" x1="0%" y1="0%" x2="0%" y2="100%">
+    <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+    <stop offset="100%" stop-color="#D2DAE4" stop-opacity="0.10"/>
+  </linearGradient>
+  <linearGradient id="glass-icon-well" x1="0%" y1="0%" x2="85%" y2="100%">
+    <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+    <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.03"/>
+  </linearGradient>
+  <linearGradient id="top-rim" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+    <stop offset="18%" stop-color="#FFFFFF" stop-opacity="0.34"/>
+    <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.46"/>
+    <stop offset="82%" stop-color="#FFFFFF" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="h-fade" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop offset="0%" stop-color="#D2DAE4" stop-opacity="0.14"/>
+    <stop offset="50%" stop-color="#D2DAE4" stop-opacity="0.38"/>
+    <stop offset="100%" stop-color="#D2DAE4" stop-opacity="0.14"/>
+  </linearGradient>
+  <linearGradient id="v-fade" x1="0%" y1="0%" x2="0%" y2="100%">
+    <stop offset="0%" stop-color="#D2DAE4" stop-opacity="0"/>
+    <stop offset="22%" stop-color="#D2DAE4" stop-opacity="0.26"/>
+    <stop offset="78%" stop-color="#D2DAE4" stop-opacity="0.26"/>
+    <stop offset="100%" stop-color="#D2DAE4" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="ambient-tr" cx="80%" cy="10%" r="62%">
+    <stop offset="0%" stop-color="#F4F7FB" stop-opacity="0.17"/>
+    <stop offset="32%" stop-color="#C3CDDB" stop-opacity="0.08"/>
+    <stop offset="68%" stop-color="#1D2025" stop-opacity="0.08"/>
+    <stop offset="100%" stop-color="#0A0A0A" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="ambient-bl" cx="14%" cy="92%" r="52%">
+    <stop offset="0%" stop-color="#D2DAE4" stop-opacity="0.075"/>
+    <stop offset="55%" stop-color="#1D2025" stop-opacity="0.04"/>
+    <stop offset="100%" stop-color="#0A0A0A" stop-opacity="0"/>
+  </radialGradient>
+  
+</defs>
+<clipPath id="proj-clip"><rect width="588" height="308" rx="22"/></clipPath>
+<g clip-path="url(#proj-clip)">
+  <rect width="588" height="308" fill="#0A0A0A"/>
+  <rect width="588" height="308" fill="url(#ambient-tr)" opacity="0.85"/>
+  <rect width="588" height="308" fill="url(#ambient-bl)" opacity="0.8"/>
+</g>
+<rect x="0.5" y="0.5" width="587" height="307" rx="22" fill="url(#glass-bg)" stroke="#EBF1F8" stroke-opacity="0.16" stroke-width="1"/>
+  <line x1="22.5" y1="1.25" x2="565.5" y2="1.25" stroke="url(#top-rim)" stroke-opacity="0.72" stroke-width="1"/>
+
+<!-- Card Meta -->
+<text x="32" y="37" font-family="'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="500" letter-spacing="1.2" fill="#AAAAAA">02 / PROJETO</text>
+<text x="556" y="37" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="500" letter-spacing="1.2" fill="#D2DAE4">FULL STACK</text>
+<line x1="32" y1="53" x2="556" y2="53" stroke="#FFFFFF" stroke-opacity="0.085" stroke-width="1"/>
+
+<!-- Floating circular Liquid Glass arrow lens (matching .work-visual-arrow) -->
+<circle cx="536" cy="96" r="20" fill="url(#glass-pill)" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1"/>
+<g transform="translate(528.0,88.0) scale(0.6667)" fill="none" stroke="#F5F5F3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></g>
+
+<!-- Title & description -->
+<path d="M41.58 108L36.06 108L36.06 104.62L41.39 104.62Q43.67 104.62 45.21 103.77Q46.74 102.93 47.51 101.25Q48.29 99.58 48.29 97.06Q48.29 94.57 47.51 92.90Q46.74 91.23 45.23 90.39Q43.73 89.56 41.49 89.56L35.94 89.56L35.94 86.17L41.73 86.17Q44.98 86.17 47.31 87.48Q49.64 88.78 50.89 91.23Q52.14 93.67 52.14 97.06Q52.14 100.47 50.89 102.92Q49.64 105.38 47.27 106.69Q44.91 108 41.58 108M34.20 86.17L38.11 86.17L38.11 108L34.20 108L34.20 86.17M57.85 108L54.04 108L54.04 91.62L57.73 91.62L57.73 94.36L57.90 94.36Q58.34 92.94 59.44 92.17Q60.54 91.40 61.95 91.40Q62.27 91.40 62.66 91.43Q63.06 91.46 63.34 91.51L63.34 95.01Q63.10 94.93 62.58 94.88Q62.05 94.82 61.54 94.82Q60.48 94.82 59.64 95.27Q58.80 95.72 58.32 96.52Q57.85 97.32 57.85 98.36L57.85 108M68.59 108.34Q67.03 108.34 65.79 107.77Q64.54 107.21 63.83 106.11Q63.11 105.01 63.11 103.40Q63.11 102.01 63.63 101.10Q64.15 100.19 65.04 99.65Q65.92 99.11 67.03 98.83Q68.15 98.55 69.35 98.43Q70.77 98.27 71.66 98.16Q72.56 98.04 72.97 97.78Q73.39 97.51 73.39 96.96L73.39 96.88Q73.39 96.08 73.07 95.51Q72.75 94.95 72.11 94.65Q71.47 94.35 70.54 94.35Q69.58 94.35 68.89 94.64Q68.19 94.93 67.75 95.40Q67.31 95.87 67.11 96.41L63.58 95.70Q64.06 94.25 65.07 93.30Q66.08 92.36 67.48 91.89Q68.88 91.42 70.52 91.42Q71.68 91.42 72.86 91.69Q74.04 91.96 75.02 92.60Q76 93.25 76.60 94.33Q77.20 95.42 77.20 97.06L77.20 108L73.55 108L73.55 105.74L73.41 105.74Q73.04 106.43 72.40 107.03Q71.77 107.62 70.82 107.98Q69.88 108.34 68.59 108.34M69.57 105.51Q70.76 105.51 71.61 105.04Q72.47 104.57 72.95 103.80Q73.42 103.03 73.42 102.13L73.42 100.19Q73.23 100.34 72.78 100.47Q72.34 100.60 71.79 100.71Q71.24 100.81 70.70 100.88Q70.17 100.95 69.80 101Q68.95 101.12 68.27 101.38Q67.58 101.64 67.19 102.12Q66.80 102.59 66.80 103.36Q66.80 104.06 67.16 104.54Q67.52 105.01 68.14 105.26Q68.76 105.51 69.57 105.51M82.35 108.25Q81.37 108.25 80.69 107.58Q80 106.90 80 105.91Q80 104.92 80.69 104.25Q81.37 103.58 82.35 103.58Q83.34 103.58 84.03 104.25Q84.71 104.92 84.71 105.91Q84.71 106.90 84.03 107.58Q83.34 108.25 82.35 108.25M96.82 108L92.98 108L92.98 86.17L98.87 86.17L103.01 97.44Q103.23 98.07 103.50 99.06Q103.77 100.05 104.06 101.19Q104.35 102.33 104.60 103.42Q104.86 104.51 105.03 105.35L104.24 105.35Q104.42 104.53 104.68 103.45Q104.93 102.38 105.22 101.23Q105.50 100.08 105.77 99.08Q106.04 98.08 106.25 97.44L110.35 86.17L116.25 86.17L116.25 108L112.36 108L112.36 96.98Q112.36 96.28 112.37 95.29Q112.39 94.29 112.42 93.15Q112.45 92 112.48 90.84Q112.50 89.67 112.50 88.62L112.78 88.62Q112.49 89.78 112.15 90.99Q111.80 92.19 111.46 93.33Q111.13 94.46 110.83 95.42Q110.53 96.37 110.31 96.98L106.28 108L102.95 108L98.87 96.98Q98.65 96.37 98.35 95.44Q98.05 94.51 97.70 93.38Q97.36 92.25 97.01 91.03Q96.67 89.81 96.33 88.62L96.66 88.62Q96.67 89.60 96.70 90.75Q96.73 91.90 96.75 93.06Q96.77 94.22 96.79 95.23Q96.82 96.25 96.82 96.98L96.82 108M122.63 108L118.82 108L118.82 91.62L122.63 91.62L122.63 108M120.73 89.31Q119.82 89.31 119.17 88.69Q118.52 88.08 118.52 87.23Q118.52 86.35 119.17 85.74Q119.82 85.13 120.73 85.13Q121.65 85.13 122.30 85.74Q122.95 86.35 122.95 87.21Q122.95 88.08 122.30 88.69Q121.65 89.31 120.73 89.31M125.03 86.17L128.83 86.17L128.83 108L125.03 108L125.03 86.17M138.46 108.34Q135.99 108.34 134.21 107.30Q132.43 106.26 131.47 104.37Q130.51 102.48 130.51 99.91Q130.51 97.38 131.45 95.48Q132.40 93.57 134.13 92.49Q135.87 91.42 138.21 91.42Q139.71 91.42 141.06 91.90Q142.42 92.38 143.47 93.40Q144.51 94.41 145.11 95.97Q145.70 97.53 145.70 99.68L145.70 100.88L132.31 100.88L132.31 98.29L143.81 98.29L142.02 99.05Q142.02 97.67 141.60 96.63Q141.17 95.58 140.33 94.99Q139.49 94.41 138.23 94.41Q136.97 94.41 136.09 95Q135.21 95.59 134.75 96.58Q134.29 97.57 134.29 98.79L134.29 100.57Q134.29 102.13 134.82 103.20Q135.34 104.26 136.30 104.81Q137.25 105.35 138.51 105.35Q139.34 105.35 140.02 105.11Q140.70 104.87 141.20 104.39Q141.70 103.91 141.95 103.22L145.45 103.94Q145.05 105.26 144.10 106.25Q143.15 107.24 141.72 107.79Q140.29 108.34 138.46 108.34M151.12 98.41L151.12 108L147.32 108L147.32 91.62L150.92 91.62L150.98 95.67L150.67 95.67Q151.36 93.54 152.69 92.48Q154.02 91.42 156.03 91.42Q157.72 91.42 158.98 92.14Q160.24 92.85 160.93 94.23Q161.63 95.61 161.63 97.58L161.63 108L157.82 108L157.82 98.17Q157.82 96.53 156.97 95.59Q156.12 94.66 154.63 94.66Q153.61 94.66 152.82 95.09Q152.03 95.53 151.58 96.38Q151.12 97.22 151.12 98.41M168.59 108.34Q167.04 108.34 165.79 107.77Q164.55 107.21 163.83 106.11Q163.11 105.01 163.11 103.40Q163.11 102.01 163.63 101.10Q164.15 100.19 165.04 99.65Q165.92 99.11 167.04 98.83Q168.15 98.55 169.35 98.43Q170.77 98.27 171.67 98.16Q172.56 98.04 172.98 97.78Q173.40 97.51 173.40 96.96L173.40 96.88Q173.40 96.08 173.07 95.51Q172.75 94.95 172.11 94.65Q171.48 94.35 170.54 94.35Q169.59 94.35 168.89 94.64Q168.20 94.93 167.76 95.40Q167.32 95.87 167.11 96.41L163.58 95.70Q164.06 94.25 165.08 93.30Q166.09 92.36 167.48 91.89Q168.88 91.42 170.52 91.42Q171.68 91.42 172.86 91.69Q174.04 91.96 175.02 92.60Q176 93.25 176.60 94.33Q177.20 95.42 177.20 97.06L177.20 108L173.56 108L173.56 105.74L173.41 105.74Q173.04 106.43 172.41 107.03Q171.77 107.62 170.82 107.98Q169.88 108.34 168.59 108.34M169.57 105.51Q170.76 105.51 171.62 105.04Q172.47 104.57 172.95 103.80Q173.42 103.03 173.42 102.13L173.42 100.19Q173.23 100.34 172.79 100.47Q172.34 100.60 171.79 100.71Q171.24 100.81 170.71 100.88Q170.17 100.95 169.81 101Q168.96 101.12 168.27 101.38Q167.58 101.64 167.19 102.12Q166.80 102.59 166.80 103.36Q166.80 104.06 167.16 104.54Q167.52 105.01 168.14 105.26Q168.77 105.51 169.57 105.51M191.44 89.47L184.70 89.47L184.70 86.17L202.07 86.17L202.07 89.47L195.35 89.47L195.35 108L191.44 108L191.44 89.47M206.03 108.34Q204.48 108.34 203.24 107.77Q201.99 107.21 201.27 106.11Q200.55 105.01 200.55 103.40Q200.55 102.01 201.07 101.10Q201.59 100.19 202.48 99.65Q203.37 99.11 204.48 98.83Q205.59 98.55 206.80 98.43Q208.22 98.27 209.11 98.16Q210 98.04 210.42 97.78Q210.84 97.51 210.84 96.96L210.84 96.88Q210.84 96.08 210.52 95.51Q210.19 94.95 209.56 94.65Q208.92 94.35 207.98 94.35Q207.03 94.35 206.33 94.64Q205.64 94.93 205.20 95.40Q204.76 95.87 204.55 96.41L201.02 95.70Q201.51 94.25 202.52 93.30Q203.53 92.36 204.93 91.89Q206.33 91.42 207.97 91.42Q209.12 91.42 210.30 91.69Q211.48 91.96 212.46 92.60Q213.45 93.25 214.05 94.33Q214.65 95.42 214.65 97.06L214.65 108L211 108L211 105.74L210.85 105.74Q210.49 106.43 209.85 107.03Q209.21 107.62 208.27 107.98Q207.32 108.34 206.03 108.34M207.01 105.51Q208.20 105.51 209.06 105.04Q209.92 104.57 210.39 103.80Q210.87 103.03 210.87 102.13L210.87 100.19Q210.68 100.34 210.23 100.47Q209.78 100.60 209.23 100.71Q208.68 100.81 208.15 100.88Q207.62 100.95 207.25 101Q206.40 101.12 205.71 101.38Q205.02 101.64 204.63 102.12Q204.25 102.59 204.25 103.36Q204.25 104.06 204.61 104.54Q204.96 105.01 205.59 105.26Q206.21 105.51 207.01 105.51M223.47 99.69L220.53 102.84L220.53 98.23L221.13 98.23L227.03 91.62L231.50 91.62L224.26 99.69L223.47 99.69M220.85 108L217.04 108L217.04 86.17L220.85 86.17L220.85 108M231.88 108L227.31 108L221.95 100.54L224.52 97.85L231.88 108M239.03 108.34Q236.56 108.34 234.78 107.30Q233 106.26 232.04 104.37Q231.08 102.48 231.08 99.91Q231.08 97.38 232.02 95.48Q232.97 93.57 234.70 92.49Q236.44 91.42 238.78 91.42Q240.28 91.42 241.63 91.90Q242.99 92.38 244.03 93.40Q245.08 94.41 245.68 95.97Q246.27 97.53 246.27 99.68L246.27 100.88L232.88 100.88L232.88 98.29L244.38 98.29L242.59 99.05Q242.59 97.67 242.17 96.63Q241.74 95.58 240.90 94.99Q240.06 94.41 238.80 94.41Q237.54 94.41 236.66 95Q235.78 95.59 235.32 96.58Q234.86 97.57 234.86 98.79L234.86 100.57Q234.86 102.13 235.38 103.20Q235.91 104.26 236.86 104.81Q237.82 105.35 239.08 105.35Q239.91 105.35 240.59 105.11Q241.27 104.87 241.77 104.39Q242.27 103.91 242.52 103.22L246.02 103.94Q245.62 105.26 244.67 106.25Q243.72 107.24 242.29 107.79Q240.86 108.34 239.03 108.34M251.69 98.41L251.69 108L247.89 108L247.89 91.62L251.49 91.62L251.55 95.67L251.24 95.67Q251.93 93.54 253.26 92.48Q254.59 91.42 256.60 91.42Q258.29 91.42 259.55 92.14Q260.81 92.85 261.50 94.23Q262.20 95.61 262.20 97.58L262.20 108L258.39 108L258.39 98.17Q258.39 96.53 257.54 95.59Q256.69 94.66 255.19 94.66Q254.18 94.66 253.39 95.09Q252.60 95.53 252.15 96.38Q251.69 97.22 251.69 98.41M269.16 108.34Q267.61 108.34 266.36 107.77Q265.12 107.21 264.40 106.11Q263.68 105.01 263.68 103.40Q263.68 102.01 264.20 101.10Q264.72 100.19 265.61 99.65Q266.49 99.11 267.61 98.83Q268.72 98.55 269.92 98.43Q271.34 98.27 272.24 98.16Q273.13 98.04 273.55 97.78Q273.96 97.51 273.96 96.96L273.96 96.88Q273.96 96.08 273.64 95.51Q273.32 94.95 272.68 94.65Q272.05 94.35 271.11 94.35Q270.16 94.35 269.46 94.64Q268.76 94.93 268.32 95.40Q267.89 95.87 267.68 96.41L264.15 95.70Q264.63 94.25 265.64 93.30Q266.66 92.36 268.05 91.89Q269.45 91.42 271.09 91.42Q272.25 91.42 273.43 91.69Q274.61 91.96 275.59 92.60Q276.57 93.25 277.17 94.33Q277.77 95.42 277.77 97.06L277.77 108L274.13 108L274.13 105.74L273.98 105.74Q273.61 106.43 272.98 107.03Q272.34 107.62 271.39 107.98Q270.45 108.34 269.16 108.34M270.14 105.51Q271.33 105.51 272.18 105.04Q273.04 104.57 273.52 103.80Q273.99 103.03 273.99 102.13L273.99 100.19Q273.80 100.34 273.36 100.47Q272.91 100.60 272.36 100.71Q271.81 100.81 271.28 100.88Q270.74 100.95 270.38 101Q269.53 101.12 268.84 101.38Q268.15 101.64 267.76 102.12Q267.37 102.59 267.37 103.36Q267.37 104.06 267.73 104.54Q268.09 105.01 268.71 105.26Q269.34 105.51 270.14 105.51M286.60 99.69L283.65 102.84L283.65 98.23L284.25 98.23L290.16 91.62L294.62 91.62L287.39 99.69L286.60 99.69M283.97 108L280.17 108L280.17 86.17L283.97 86.17L283.97 108M295.01 108L290.43 108L285.07 100.54L287.65 97.85L295.01 108M300.17 108.34Q298.61 108.34 297.37 107.77Q296.12 107.21 295.41 106.11Q294.69 105.01 294.69 103.40Q294.69 102.01 295.21 101.10Q295.73 100.19 296.61 99.65Q297.50 99.11 298.61 98.83Q299.73 98.55 300.93 98.43Q302.35 98.27 303.24 98.16Q304.14 98.04 304.55 97.78Q304.97 97.51 304.97 96.96L304.97 96.88Q304.97 96.08 304.65 95.51Q304.33 94.95 303.69 94.65Q303.05 94.35 302.11 94.35Q301.16 94.35 300.47 94.64Q299.77 94.93 299.33 95.40Q298.89 95.87 298.69 96.41L295.16 95.70Q295.64 94.25 296.65 93.30Q297.66 92.36 299.06 91.89Q300.46 91.42 302.10 91.42Q303.26 91.42 304.44 91.69Q305.62 91.96 306.60 92.60Q307.58 93.25 308.18 94.33Q308.78 95.42 308.78 97.06L308.78 108L305.13 108L305.13 105.74L304.99 105.74Q304.62 106.43 303.98 107.03Q303.35 107.62 302.40 107.98Q301.46 108.34 300.17 108.34M301.15 105.51Q302.33 105.51 303.19 105.04Q304.05 104.57 304.52 103.80Q305 103.03 305 102.13L305 100.19Q304.81 100.34 304.36 100.47Q303.92 100.60 303.37 100.71Q302.82 100.81 302.28 100.88Q301.75 100.95 301.38 101Q300.53 101.12 299.84 101.38Q299.16 101.64 298.77 102.12Q298.38 102.59 298.38 103.36Q298.38 104.06 298.74 104.54Q299.10 105.01 299.72 105.26Q300.34 105.51 301.15 105.51" fill="#F5F5F3"/>
+<text x="32" y="144" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#AAAAAA">Site institucional para consultório odontológico.</text>
+<text x="32" y="166" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#AAAAAA">Interface rápida, totalmente responsiva e com foco direto</text>
+<text x="32" y="188" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#AAAAAA">no agendamento de consultas.</text>
+
+<!-- Tech pills -->
+<rect x="32" y="212" width="60" height="25" rx="12.5" fill="url(#glass-pill)" stroke="#EBF1F8" stroke-opacity="0.15" stroke-width="1"/>
+  <line x1="44.5" y1="212.6" x2="79.5" y2="212.6" stroke="url(#top-rim)" stroke-opacity="0.45" stroke-width="0.8"/>
+  <text x="62.0" y="228.2" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" fill="#C5C9CF">Vue 3</text>
+  <rect x="99" y="212" width="95" height="25" rx="12.5" fill="url(#glass-pill)" stroke="#EBF1F8" stroke-opacity="0.15" stroke-width="1"/>
+  <line x1="111.5" y1="212.6" x2="181.5" y2="212.6" stroke="url(#top-rim)" stroke-opacity="0.45" stroke-width="0.8"/>
+  <text x="146.5" y="228.2" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" fill="#C5C9CF">TypeScript</text>
+  <rect x="201" y="212" width="74" height="25" rx="12.5" fill="url(#glass-pill)" stroke="#EBF1F8" stroke-opacity="0.15" stroke-width="1"/>
+  <line x1="213.5" y1="212.6" x2="262.5" y2="212.6" stroke="url(#top-rim)" stroke-opacity="0.45" stroke-width="0.8"/>
+  <text x="238.0" y="228.2" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" fill="#C5C9CF">Node.js</text>
+  <rect x="282" y="212" width="109" height="25" rx="12.5" fill="url(#glass-pill)" stroke="#EBF1F8" stroke-opacity="0.15" stroke-width="1"/>
+  <line x1="294.5" y1="212.6" x2="378.5" y2="212.6" stroke="url(#top-rim)" stroke-opacity="0.45" stroke-width="0.8"/>
+  <text x="336.5" y="228.2" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" fill="#C5C9CF">Tailwind CSS</text>
+  <rect x="398" y="212" width="67" height="25" rx="12.5" fill="url(#glass-pill)" stroke="#EBF1F8" stroke-opacity="0.15" stroke-width="1"/>
+  <line x1="410.5" y1="212.6" x2="452.5" y2="212.6" stroke="url(#top-rim)" stroke-opacity="0.45" stroke-width="0.8"/>
+  <text x="431.5" y="228.2" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" fill="#C5C9CF">Docker</text>
+
+<!-- Bottom URL bar -->
+<line x1="32" y1="258" x2="556" y2="258" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
+<text x="32" y="286" font-family="'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" letter-spacing="0.4" fill="#D2DAE4">dramilenatakenaka.com</text>
+<text x="536" y="286" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="500" letter-spacing="1.1" fill="#AAAAAA">VER PROJETO</text>
+<g transform="translate(543.0,275.5) scale(0.5417)" fill="none" stroke="#D2DAE4" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></g>
+</svg>

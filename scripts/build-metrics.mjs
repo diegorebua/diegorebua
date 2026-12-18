@@ -4,9 +4,21 @@ const user = process.env.GITHUB_USER || 'diegorebua';
 const token = process.env.GITHUB_TOKEN;
 const output = process.env.OUTPUT_DIR || 'dist';
 if (!token) throw new Error('GITHUB_TOKEN is required');
-const C = { bg: '#040711', panel: '#080e1d', line: '#1b3653', cyan: '#38bdf8', blue: '#2563eb', white: '#f0f6ff', muted: '#94a3b8' };
-const mono = "'JetBrains Mono',Consolas,monospace";
-const sans = "'Arial Narrow',Impact,'Arial Black',sans-serif";
+
+// Liquid Silver / Polished Titanium tokens aligned with diegorebua.com
+const C = {
+  bg: '#0A0A0A',
+  surface: '#141518',
+  border: '#EBF1F8',
+  text: '#F5F5F3',
+  muted: '#AAAAAA',
+  subtle: '#8A909A',
+  accent: '#D2DAE4',
+  accentBright: '#F4F7FB',
+};
+
+const mono = "'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace";
+const sans = "Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif";
 const xml = value => String(value).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 const fmt = value => new Intl.NumberFormat('pt-BR').format(value);
 
@@ -36,6 +48,7 @@ const query = `query($login: String!) {
     }
   }
 }`;
+
 const [result, events] = await Promise.all([
   github('https://api.github.com/graphql', {
     method: 'POST',
@@ -44,7 +57,9 @@ const [result, events] = await Promise.all([
   }),
   github(`https://api.github.com/users/${encodeURIComponent(user)}/events?per_page=100`),
 ]);
+
 if (result.errors?.length || !result.data?.user) throw new Error(JSON.stringify(result.errors || 'User missing'));
+
 const u = result.data.user;
 const cc = u.contributionsCollection;
 const stats = [
@@ -56,30 +71,36 @@ const stats = [
 ];
 
 function frame(w, h, title, body) {
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${xml(title)}"><title>${xml(title)}</title><defs><linearGradient id="bar"><stop stop-color="${C.cyan}"/><stop offset="1" stop-color="${C.blue}"/></linearGradient><pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="${C.cyan}" opacity=".18"/></pattern></defs><rect width="${w}" height="${h}" rx="24" fill="${C.bg}"/><rect width="${w}" height="${h}" rx="24" fill="url(#dots)"/><rect x="1" y="1" width="${w-2}" height="${h-2}" rx="23" fill="none" stroke="${C.line}" stroke-width="2"/>${body}</svg>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${xml(title)}"><title>${xml(title)}</title><defs><linearGradient id="silver-bar" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="45%" stop-color="#D2DAE4"/><stop offset="100%" stop-color="#7B8594"/></linearGradient><linearGradient id="glass-bg" x1="0%" y1="0%" x2="88%" y2="100%"><stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.095"/><stop offset="48%" stop-color="#FFFFFF" stop-opacity="0.022"/><stop offset="100%" stop-color="#D2DAE4" stop-opacity="0.075"/></linearGradient><linearGradient id="top-rim" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.44"/><stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient><radialGradient id="ambient-tr" cx="82%" cy="10%" r="60%"><stop offset="0%" stop-color="#F4F7FB" stop-opacity="0.14"/><stop offset="45%" stop-color="#C3CDDB" stop-opacity="0.05"/><stop offset="100%" stop-color="#0A0A0A" stop-opacity="0"/></radialGradient></defs><clipPath id="frame-clip"><rect width="${w}" height="${h}" rx="24"/></clipPath><g clip-path="url(#frame-clip)"><rect width="${w}" height="${h}" fill="${C.bg}"/><rect width="${w}" height="${h}" fill="url(#ambient-tr)"/></g><rect x="0.5" y="0.5" width="${w - 1}" height="${h - 1}" rx="23.5" fill="none" stroke="${C.border}" stroke-opacity="0.16" stroke-width="1"/><line x1="24" y1="0.75" x2="${w - 24}" y2="0.75" stroke="url(#top-rim)" stroke-opacity="0.7" stroke-width="1"/>${body}</svg>`;
 }
-let numberBody = `<text x="32" y="48" font-family="${mono}" font-size="13" letter-spacing="3" fill="${C.cyan}">03 / GITHUB EM NÚMEROS</text><path d="M32 69h1136" stroke="${C.line}"/>`;
+
+let numberBody = `<text x="40" y="46" font-family="${mono}" font-size="11" font-weight="500" letter-spacing="1.4" fill="${C.muted}">GITHUB EM NÚMEROS</text><line x1="40" y1="64" x2="1160" y2="64" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>`;
 stats.forEach(([label, value], index) => {
-  const x = 32 + index * 232;
-  numberBody += `<rect x="${x}" y="89" width="214" height="104" rx="13" fill="${C.panel}" stroke="${C.line}"/><text x="${x+17}" y="145" font-family="${mono}" font-size="35" font-weight="700" fill="${index % 2 ? C.white : C.cyan}">${fmt(value)}</text><text x="${x+17}" y="172" font-family="${mono}" font-size="10" letter-spacing=".6" fill="${C.muted}">${label}</text>`;
+  const x = 40 + index * 228;
+  numberBody += `<rect x="${x}" y="86" width="208" height="106" rx="16" fill="url(#glass-bg)" stroke="${C.border}" stroke-opacity="0.16" stroke-width="1"/><line x1="${x + 16}" y1="86.7" x2="${x + 192}" y2="86.7" stroke="url(#top-rim)" stroke-opacity="0.6" stroke-width="0.9"/><text x="${x + 20}" y="142" font-family="${sans}" font-size="36" font-weight="600" letter-spacing="-1.5" fill="${index % 2 ? C.accent : C.text}">${fmt(value)}</text><text x="${x + 20}" y="170" font-family="${mono}" font-size="10" letter-spacing="0.8" fill="${C.muted}">${label}</text>`;
 });
-numberBody += `<text x="32" y="220" font-family="${mono}" font-size="11" fill="${C.muted}">Dados do GitHub · atualização automática a cada 24 horas</text>`;
+numberBody += `<text x="40" y="220" font-family="${mono}" font-size="10.5" fill="${C.subtle}">Dados do GitHub · atualização automática a cada 24 horas</text>`;
 
 const hours = Array(24).fill(0);
 for (const event of events) {
   if (event.type !== 'PushEvent') continue;
-  const hour = Number(new Intl.DateTimeFormat('en-GB', { hour: '2-digit', hourCycle: 'h23', timeZone: 'America/Sao_Paulo' }).format(new Date(event.created_at)));
+  const hour = Number(
+    new Intl.DateTimeFormat('en-GB', { hour: '2-digit', hourCycle: 'h23', timeZone: 'America/Sao_Paulo' }).format(
+      new Date(event.created_at),
+    ),
+  );
   if (Number.isInteger(hour) && hour >= 0 && hour < 24) hours[hour] += event.payload?.commits?.length ?? event.payload?.size ?? 1;
 }
+
 const peak = Math.max(...hours, 1);
 const total = hours.reduce((sum, n) => sum + n, 0);
-let hoursBody = `<text x="32" y="48" font-family="${mono}" font-size="13" letter-spacing="3" fill="${C.cyan}">02 / QUANDO O CÓDIGO ACONTECE</text><path d="M32 69h1136" stroke="${C.line}"/>`;
+let hoursBody = `<text x="40" y="46" font-family="${mono}" font-size="11" font-weight="500" letter-spacing="1.4" fill="${C.muted}">QUANDO O CÓDIGO ACONTECE</text><line x1="40" y1="64" x2="1160" y2="64" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>`;
 hours.forEach((value, hour) => {
   const x = 44 + hour * 47;
-  const h = value ? Math.max(8, Math.round(value / peak * 122)) : 4;
-  hoursBody += `<rect x="${x}" y="${224-h}" width="30" height="${h}" rx="4" fill="${value ? 'url(#bar)' : C.line}"/><text x="${x+15}" y="247" text-anchor="middle" font-family="${mono}" font-size="10" fill="${C.muted}">${String(hour).padStart(2,'0')}</text>`;
+  const h = value ? Math.max(8, Math.round((value / peak) * 124)) : 4;
+  hoursBody += `<rect x="${x}" y="${224 - h}" width="28" height="${h}" rx="5" fill="${value ? 'url(#silver-bar)' : '#FFFFFF'}" fill-opacity="${value ? '0.92' : '0.1'}"/><text x="${x + 14}" y="247" text-anchor="middle" font-family="${mono}" font-size="10" fill="${C.muted}">${String(hour).padStart(2, '0')}</text>`;
 });
-hoursBody += `<text x="32" y="278" font-family="${mono}" font-size="11" fill="${C.muted}">${total ? `Horário de São Paulo · ${fmt(total)} commits nos eventos públicos recentes` : 'Sem pushes públicos nos eventos recentes'}</text>`;
+hoursBody += `<text x="40" y="278" font-family="${mono}" font-size="10.5" fill="${C.subtle}">${total ? `Horário de São Paulo · ${fmt(total)} commits nos eventos públicos recentes` : 'Sem pushes públicos nos eventos recentes'}</text>`;
 
 await mkdir(output, { recursive: true });
 await Promise.all([

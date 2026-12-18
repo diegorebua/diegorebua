@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="124" viewBox="0 0 288 124" role="img" aria-label="Instagram — @diegorebua">
+<title>Instagram — @diegorebua</title>
+<defs>
+  <linearGradient id="silver-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#FFFFFF"/>
+    <stop offset="28%" stop-color="#DCE3EC"/>
+    <stop offset="56%" stop-color="#8F99A8"/>
+    <stop offset="82%" stop-color="#F3F6FA"/>
+    <stop offset="100%" stop-color="#A6B0BF"/>
+  </linearGradient>
+  
+  <linearGradient id="glass-bg" x1="0%" y1="0%" x2="88%" y2="100%">
+    <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.095"/>
+    <stop offset="48%" stop-color="#FFFFFF" stop-opacity="0.022"/>
+    <stop offset="100%" stop-color="#D2DAE4" stop-opacity="0.075"/>
+  </linearGradient>
+  <linearGradient id="glass-pill" x1="0%" y1="0%" x2="0%" y2="100%">
+    <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.12"/>
+    <stop offset="100%" stop-color="#D2DAE4" stop-opacity="0.035"/>
+  </linearGradient>
+  <linearGradient id="glass-cta" x1="0%" y1="0%" x2="0%" y2="100%">
+    <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+    <stop offset="100%" stop-color="#D2DAE4" stop-opacity="0.10"/>
+  </linearGradient>
+  <linearGradient id="glass-icon-well" x1="0%" y1="0%" x2="85%" y2="100%">
+    <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+    <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.03"/>
+  </linearGradient>
+  <linearGradient id="top-rim" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+    <stop offset="18%" stop-color="#FFFFFF" stop-opacity="0.34"/>
+    <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.46"/>
+    <stop offset="82%" stop-color="#FFFFFF" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="h-fade" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop offset="0%" stop-color="#D2DAE4" stop-opacity="0.14"/>
+    <stop offset="50%" stop-color="#D2DAE4" stop-opacity="0.38"/>
+    <stop offset="100%" stop-color="#D2DAE4" stop-opacity="0.14"/>
+  </linearGradient>
+  <linearGradient id="v-fade" x1="0%" y1="0%" x2="0%" y2="100%">
+    <stop offset="0%" stop-color="#D2DAE4" stop-opacity="0"/>
+    <stop offset="22%" stop-color="#D2DAE4" stop-opacity="0.26"/>
+    <stop offset="78%" stop-color="#D2DAE4" stop-opacity="0.26"/>
+    <stop offset="100%" stop-color="#D2DAE4" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="ambient-tr" cx="80%" cy="10%" r="62%">
+    <stop offset="0%" stop-color="#F4F7FB" stop-opacity="0.17"/>
+    <stop offset="32%" stop-color="#C3CDDB" stop-opacity="0.08"/>
+    <stop offset="68%" stop-color="#1D2025" stop-opacity="0.08"/>
+    <stop offset="100%" stop-color="#0A0A0A" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="ambient-bl" cx="14%" cy="92%" r="52%">
+    <stop offset="0%" stop-color="#D2DAE4" stop-opacity="0.075"/>
+    <stop offset="55%" stop-color="#1D2025" stop-opacity="0.04"/>
+    <stop offset="100%" stop-color="#0A0A0A" stop-opacity="0"/>
+  </radialGradient>
+  
+</defs>
+<clipPath id="card-clip"><rect width="288" height="124" rx="18"/></clipPath>
+<g clip-path="url(#card-clip)">
+  <rect width="288" height="124" fill="#0A0A0A"/>
+  <rect width="288" height="124" fill="url(#ambient-tr)" opacity="0.7"/>
+</g>
+<rect x="0.5" y="0.5" width="287" height="123" rx="18" fill="url(#glass-bg)" stroke="#EBF1F8" stroke-opacity="0.17" stroke-width="1"/>
+  <line x1="18.5" y1="1.25" x2="269.5" y2="1.25" stroke="url(#top-rim)" stroke-opacity="0.72" stroke-width="1"/>
+
+<!-- Icon well -->
+<rect x="22" y="20" width="38" height="38" rx="11" fill="url(#glass-icon-well)" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1"/>
+<line x1="31" y1="20.7" x2="51" y2="20.7" stroke="url(#top-rim)" stroke-opacity="0.6" stroke-width="0.9"/>
+<g transform="translate(31, 29)" color="#F4F7FB">
+  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#F4F7FB" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#F4F7FB" stroke="none"/></svg>
+</g>
+
+<!-- Top-right arrow lens -->
+<circle cx="252" cy="39" r="15.5" fill="#FFFFFF" fill-opacity="0.045" stroke="#EBF1F8" stroke-opacity="0.18" stroke-width="1"/>
+<g transform="translate(245.0,32.0) scale(0.5833)" fill="none" stroke="#D2DAE4" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></g>
+
+<!-- Label & mono handle -->
+<path d="M23.35 73.54L25.77 73.54L25.77 87L23.35 87L23.35 73.54M30.07 81.08L30.07 87L27.72 87L27.72 76.90L29.94 76.90L29.98 79.39L29.79 79.39Q30.21 78.08 31.04 77.43Q31.86 76.77 33.10 76.77Q34.13 76.77 34.91 77.22Q35.69 77.66 36.12 78.51Q36.55 79.36 36.55 80.58L36.55 87L34.20 87L34.20 80.94Q34.20 79.93 33.67 79.35Q33.15 78.77 32.23 78.77Q31.61 78.77 31.12 79.04Q30.63 79.31 30.35 79.83Q30.07 80.35 30.07 81.08M42.21 87.21Q41.05 87.21 40.15 86.87Q39.26 86.54 38.69 85.90Q38.11 85.26 37.94 84.34L40.14 83.93Q40.34 84.68 40.87 85.04Q41.40 85.41 42.26 85.41Q43.13 85.41 43.64 85.06Q44.15 84.71 44.15 84.20Q44.15 83.77 43.81 83.48Q43.48 83.20 42.78 83.04L41.06 82.67Q39.63 82.37 38.92 81.66Q38.22 80.96 38.22 79.85Q38.22 78.91 38.74 78.22Q39.25 77.53 40.17 77.15Q41.08 76.77 42.29 76.77Q43.44 76.77 44.27 77.10Q45.09 77.42 45.61 78.01Q46.12 78.59 46.31 79.38L44.22 79.79Q44.05 79.26 43.60 78.89Q43.14 78.53 42.32 78.53Q41.57 78.53 41.07 78.86Q40.57 79.19 40.57 79.70Q40.57 80.14 40.90 80.43Q41.24 80.72 42.01 80.88L43.72 81.25Q45.16 81.55 45.85 82.23Q46.55 82.91 46.55 83.97Q46.55 84.93 46 85.66Q45.45 86.39 44.47 86.80Q43.49 87.21 42.21 87.21M46.84 76.90L52.58 76.90L52.58 78.74L46.84 78.74L46.84 76.90M48.28 84.35L48.28 74.50L50.63 74.50L50.63 84.15Q50.63 84.71 50.86 84.96Q51.10 85.22 51.63 85.22Q51.79 85.22 52.06 85.18Q52.32 85.14 52.49 85.10L52.86 86.92Q52.47 87.04 52.06 87.09Q51.66 87.14 51.29 87.14Q49.83 87.14 49.05 86.41Q48.28 85.69 48.28 84.35M56.70 87.21Q55.74 87.21 54.97 86.86Q54.21 86.51 53.76 85.83Q53.32 85.16 53.32 84.16Q53.32 83.31 53.64 82.75Q53.96 82.19 54.51 81.85Q55.06 81.52 55.74 81.35Q56.43 81.17 57.17 81.10Q58.05 81 58.60 80.93Q59.15 80.86 59.40 80.69Q59.66 80.53 59.66 80.19L59.66 80.14Q59.66 79.65 59.46 79.30Q59.26 78.95 58.87 78.77Q58.48 78.58 57.90 78.58Q57.31 78.58 56.88 78.76Q56.46 78.94 56.18 79.23Q55.91 79.52 55.79 79.85L53.61 79.41Q53.91 78.52 54.53 77.94Q55.15 77.35 56.02 77.06Q56.88 76.77 57.89 76.77Q58.61 76.77 59.33 76.94Q60.06 77.11 60.66 77.51Q61.27 77.90 61.64 78.57Q62.01 79.24 62.01 80.25L62.01 87L59.76 87L59.76 85.61L59.67 85.61Q59.45 86.03 59.05 86.40Q58.66 86.77 58.08 86.99Q57.49 87.21 56.70 87.21M57.30 85.46Q58.04 85.46 58.56 85.18Q59.09 84.89 59.39 84.41Q59.68 83.94 59.68 83.38L59.68 82.19Q59.56 82.28 59.29 82.36Q59.01 82.44 58.67 82.50Q58.33 82.56 58 82.61Q57.67 82.66 57.45 82.68Q56.92 82.75 56.50 82.92Q56.08 83.08 55.84 83.37Q55.60 83.67 55.60 84.14Q55.60 84.57 55.82 84.86Q56.04 85.16 56.42 85.31Q56.81 85.46 57.30 85.46M68.21 90.99Q67 90.99 66.10 90.69Q65.20 90.38 64.63 89.85Q64.05 89.32 63.80 88.65L65.79 87.94Q65.95 88.22 66.24 88.52Q66.52 88.82 67 89.01Q67.47 89.20 68.20 89.20Q69.29 89.20 69.95 88.69Q70.61 88.18 70.61 87.10L70.61 85.19L70.41 85.19Q70.24 85.55 69.91 85.94Q69.57 86.32 69.01 86.58Q68.45 86.85 67.57 86.85Q66.41 86.85 65.47 86.30Q64.52 85.75 63.97 84.66Q63.41 83.57 63.41 81.92Q63.41 80.26 63.97 79.11Q64.53 77.97 65.48 77.37Q66.42 76.77 67.59 76.77Q68.48 76.77 69.06 77.07Q69.64 77.37 69.98 77.79Q70.32 78.21 70.50 78.57L70.63 78.57L70.63 76.90L72.93 76.90L72.93 87.03Q72.93 88.37 72.32 89.25Q71.71 90.13 70.64 90.56Q69.57 90.99 68.21 90.99M68.23 84.99Q69 84.99 69.53 84.63Q70.06 84.26 70.34 83.57Q70.62 82.87 70.62 81.91Q70.62 80.95 70.35 80.23Q70.07 79.51 69.54 79.11Q69.01 78.71 68.23 78.71Q67.43 78.71 66.90 79.13Q66.36 79.55 66.09 80.27Q65.82 80.98 65.82 81.91Q65.82 82.84 66.09 83.53Q66.37 84.23 66.90 84.61Q67.44 84.99 68.23 84.99M77.13 87L74.78 87L74.78 76.90L77.06 76.90L77.06 78.59L77.17 78.59Q77.44 77.71 78.11 77.24Q78.79 76.77 79.66 76.77Q79.86 76.77 80.10 76.78Q80.34 76.80 80.52 76.83L80.52 78.99Q80.37 78.94 80.05 78.91Q79.72 78.87 79.41 78.87Q78.75 78.87 78.24 79.15Q77.72 79.43 77.42 79.92Q77.13 80.41 77.13 81.06L77.13 87M84.12 87.21Q83.17 87.21 82.40 86.86Q81.63 86.51 81.19 85.83Q80.75 85.16 80.75 84.16Q80.75 83.31 81.07 82.75Q81.39 82.19 81.93 81.85Q82.48 81.52 83.17 81.35Q83.85 81.17 84.59 81.10Q85.47 81 86.02 80.93Q86.57 80.86 86.83 80.69Q87.09 80.53 87.09 80.19L87.09 80.14Q87.09 79.65 86.89 79.30Q86.69 78.95 86.30 78.77Q85.90 78.58 85.32 78.58Q84.74 78.58 84.31 78.76Q83.88 78.94 83.61 79.23Q83.34 79.52 83.21 79.85L81.03 79.41Q81.33 78.52 81.96 77.94Q82.58 77.35 83.44 77.06Q84.30 76.77 85.32 76.77Q86.03 76.77 86.76 76.94Q87.48 77.11 88.09 77.51Q88.69 77.90 89.06 78.57Q89.44 79.24 89.44 80.25L89.44 87L87.19 87L87.19 85.61L87.10 85.61Q86.87 86.03 86.48 86.40Q86.08 86.77 85.50 86.99Q84.92 87.21 84.12 87.21M84.73 85.46Q85.46 85.46 85.99 85.18Q86.52 84.89 86.81 84.41Q87.10 83.94 87.10 83.38L87.10 82.19Q86.99 82.28 86.71 82.36Q86.44 82.44 86.10 82.50Q85.76 82.56 85.43 82.61Q85.10 82.66 84.87 82.68Q84.35 82.75 83.92 82.92Q83.50 83.08 83.26 83.37Q83.02 83.67 83.02 84.14Q83.02 84.57 83.24 84.86Q83.46 85.16 83.85 85.31Q84.23 85.46 84.73 85.46M93.63 87L91.28 87L91.28 76.90L93.48 76.90L93.58 79.33L93.40 79.33Q93.62 78.43 94.08 77.86Q94.53 77.29 95.14 77.01Q95.75 76.74 96.42 76.74Q97.51 76.74 98.19 77.42Q98.86 78.11 99.14 79.45L98.86 79.45Q99.07 78.54 99.57 77.94Q100.07 77.34 100.76 77.04Q101.45 76.74 102.24 76.74Q103.15 76.74 103.87 77.14Q104.60 77.53 105.02 78.30Q105.44 79.06 105.44 80.19L105.44 87L103.10 87L103.10 80.55Q103.10 79.61 102.58 79.18Q102.07 78.74 101.34 78.74Q100.78 78.74 100.37 78.99Q99.95 79.23 99.73 79.66Q99.51 80.09 99.51 80.66L99.51 87L97.22 87L97.22 80.44Q97.22 79.67 96.74 79.21Q96.26 78.74 95.51 78.74Q94.99 78.74 94.56 78.98Q94.14 79.21 93.88 79.67Q93.63 80.13 93.63 80.81" fill="#F5F5F3"/>
+<text x="22" y="106" font-family="'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" letter-spacing="0.2" fill="#D2DAE4">@diegorebua</text>
+</svg>
